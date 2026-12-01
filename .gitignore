@@ -1,0 +1,26 @@
+# Runtime data stays on the machine that creates it.
+/library/
+/library.txt
+/fiftyone/*
+!/fiftyone/app-config.json
+!/fiftyone/brain-config.json
+!/fiftyone/brain_backends/
+!/fiftyone/serve-fiftyone.py
+/fiftyone-v4/*
+!/fiftyone-v4/scripts/
+!/fiftyone-v4/state/
+/fiftyone-v4/state/*
+!/fiftyone-v4/state/style_vocab.json
+/qdrant/
+/vendor/
+__pycache__/
+*.pyc
+*.log
+.env
+.env.*
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.heic
+*.safetensors

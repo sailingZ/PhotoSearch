@@ -1,0 +1,7 @@
+{
+  "similarity_backends": {
+    "jina_v4_maxsim": {
+      "config_cls": "jina_v4_maxsim.JinaV4MaxSimSimilarityConfig"
+    }
+  }
+}
